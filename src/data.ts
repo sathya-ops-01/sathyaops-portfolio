@@ -22,8 +22,8 @@ export const HANDLE_URL = 'https://www.instagram.com/sathya.ops'; // change if t
 export const LIVE_DEMO_URL = 'https://palm-crest-dubai.vercel.app/?brand=Aeon%20and%20Trisl';
 export const GITHUB_URL = 'https://github.com/sathya-ops-01';
 export const LINKEDIN_URL = 'https://www.linkedin.com/in/sathya-sri-a6057330a/';
-export const PHONE = '+91 93616 93865';
-export const WHATSAPP_URL = `https://wa.me/919361693865?text=${encodeURIComponent('Hi SathyaOps, I would like to discuss a project.')}`;
+export const PHONE = '+91 00000 00000';
+export const WHATSAPP_URL = `https://wa.me/910000000000?text=${encodeURIComponent('Hi SathyaOps, I would like to discuss a project.')}`;
 
 export const TOPICS = ['TwinSnap3D Demo', 'Kural Ledger Early Access', 'NexusGTM AI Agent', 'Custom 3D Web + AI Build'] as const;
 export type Topic = (typeof TOPICS)[number];
